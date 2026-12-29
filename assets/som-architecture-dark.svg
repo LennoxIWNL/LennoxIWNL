@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 422" width="1000" height="422" role="img" aria-label="SOM framework architecture">
-  <rect width="1000" height="422" fill="#0d1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 434" width="1000" height="434" role="img" aria-label="SOM framework architecture">
+  <rect width="1000" height="434" fill="#0d1117"/>
   <text x="4" y="22" fill="#e6edf3" font-size="14" font-weight="600" text-anchor="start" letter-spacing="3" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">SOM FRAMEWORK</text>
   <text x="4" y="44" fill="#8b949e" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Request path. Nothing a client says is trusted.</text>
-  <text x="996" y="22" fill="#6e7681" font-size="13" font-weight="400" text-anchor="end" letter-spacing="2" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">143 LOADABLE RESOURCES</text>
-  <text x="996" y="44" fill="#6e7681" font-size="13" font-weight="400" text-anchor="end" letter-spacing="2" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">24 SOM MODULES  /  38 TABLES  /  0 QBCORE</text>
+  <text x="996" y="22" fill="#6e7681" font-size="13" font-weight="400" text-anchor="end" letter-spacing="2" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">82,000 LINES OF LUA</text>
+  <text x="996" y="44" fill="#6e7681" font-size="13" font-weight="400" text-anchor="end" letter-spacing="2" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">74 MODULES  /  171 TABLES  /  0 QBCORE</text>
   <rect x="0" y="74" width="250" height="214" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
   <text x="20" y="108" fill="#8b949e" font-size="12" font-weight="600" text-anchor="start" letter-spacing="3" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">CLIENT</text>
   <text x="20" y="140" fill="#e6edf3" font-size="14" font-weight="500" text-anchor="start" letter-spacing="0" font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace">som-interact</text>
@@ -44,17 +44,17 @@
   <line x1="322" y1="206" x2="258" y2="206" stroke="#484f58" stroke-width="1.5"/><path d="M 258 206 l 6 -4 l 0 8 z" fill="#484f58"/><text x="290.0" y="194" fill="#6e7681" font-size="11.5" font-weight="400" text-anchor="middle" letter-spacing="1" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">state</text>
   <line x1="678" y1="148" x2="742" y2="148" stroke="#484f58" stroke-width="1.5"/><path d="M 742 148 l -6 -4 l 0 8 z" fill="#484f58"/><text x="710.0" y="136" fill="#6e7681" font-size="11.5" font-weight="400" text-anchor="middle" letter-spacing="1" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">write</text>
   <line x1="742" y1="206" x2="678" y2="206" stroke="#484f58" stroke-width="1.5"/><path d="M 678 206 l 6 -4 l 0 8 z" fill="#484f58"/><text x="710.0" y="194" fill="#6e7681" font-size="11.5" font-weight="400" text-anchor="middle" letter-spacing="1" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">read</text>
-  <rect x="0.0" y="318" width="320.0" height="104" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="0.0" y="318" width="320.0" height="115" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
   <text x="20.0" y="350" fill="#e6edf3" font-size="15" font-weight="600" text-anchor="start" letter-spacing="0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">The server decides.</text>
   <text x="20.0" y="376" fill="#8b949e" font-size="12.5" font-weight="400" text-anchor="start" letter-spacing="0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">A client requests. It never</text>
   <text x="20.0" y="395" fill="#8b949e" font-size="12.5" font-weight="400" text-anchor="start" letter-spacing="0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">asserts, and it is never</text>
   <text x="20.0" y="414" fill="#8b949e" font-size="12.5" font-weight="400" text-anchor="start" letter-spacing="0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">believed on its own word.</text>
-  <rect x="340.0" y="318" width="320.0" height="104" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="340.0" y="318" width="320.0" height="115" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
   <text x="360.0" y="350" fill="#e6edf3" font-size="15" font-weight="600" text-anchor="start" letter-spacing="0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">One writer.</text>
   <text x="360.0" y="376" fill="#8b949e" font-size="12.5" font-weight="400" text-anchor="start" letter-spacing="0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Every balance change goes</text>
   <text x="360.0" y="395" fill="#8b949e" font-size="12.5" font-weight="400" text-anchor="start" letter-spacing="0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">through one function and lands</text>
   <text x="360.0" y="414" fill="#8b949e" font-size="12.5" font-weight="400" text-anchor="start" letter-spacing="0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">in the ledger with a reason.</text>
-  <rect x="680.0" y="318" width="320.0" height="104" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="680.0" y="318" width="320.0" height="115" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
   <text x="700.0" y="350" fill="#e6edf3" font-size="15" font-weight="600" text-anchor="start" letter-spacing="0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Visibility is not permission.</text>
   <text x="700.0" y="376" fill="#8b949e" font-size="12.5" font-weight="400" text-anchor="start" letter-spacing="0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">A visible target option grants</text>
   <text x="700.0" y="395" fill="#8b949e" font-size="12.5" font-weight="400" text-anchor="start" letter-spacing="0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">nothing. Job, grade and distance</text>
